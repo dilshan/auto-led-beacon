@@ -4744,6 +4744,70 @@
 				)
 			)
 		)
+		(symbol "dilshan:LOGO"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "LG"
+				(at 0 -3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LOGO"
+				(at 0 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "LOGO_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+		)
 		(symbol "power:+5V"
 			(power)
 			(pin_numbers hide)
@@ -6946,6 +7010,70 @@
 		)
 	)
 	(symbol
+		(lib_id "dilshan:LOGO")
+		(at 264.16 210.82 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0bb236cd-1d9e-4f75-b9b4-27f553fa6375")
+		(property "Reference" "LG1"
+			(at 266.7 209.5499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LOGO"
+			(at 266.7 212.0899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "logo:elect-6mm"
+			(at 264.16 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 264.16 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "farm-light"
+				(path "/943e4da5-4705-4d24-9f25-5c38a7281acf"
+					(reference "LG1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:-BATT")
 		(at 370.84 72.39 180)
 		(unit 1)
@@ -7833,6 +7961,70 @@
 			(project "farm-light"
 				(path "/943e4da5-4705-4d24-9f25-5c38a7281acf"
 					(reference "#PWR0121")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "dilshan:LOGO")
+		(at 264.16 227.33 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3d99b85d-e3b9-49df-8c1e-1587ec8bf677")
+		(property "Reference" "LG2"
+			(at 266.7 226.0599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LOGO"
+			(at 266.7 228.5999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "logo:elect-logo-6mm"
+			(at 264.16 227.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 227.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 264.16 227.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "farm-light"
+				(path "/943e4da5-4705-4d24-9f25-5c38a7281acf"
+					(reference "LG2")
 					(unit 1)
 				)
 			)
@@ -10015,7 +10207,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 217.17 210.82 0)
+		(at 236.22 210.82 0)
 		(unit 1)
 		(exclude_from_sim yes)
 		(in_bom no)
@@ -10024,7 +10216,7 @@
 		(fields_autoplaced yes)
 		(uuid "7a363e5e-ee16-47cd-9096-a8b5809ab367")
 		(property "Reference" "H102"
-			(at 219.71 209.5499 0)
+			(at 238.76 209.5499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10033,7 +10225,7 @@
 			)
 		)
 		(property "Value" "M3"
-			(at 219.71 212.0899 0)
+			(at 238.76 212.0899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10042,7 +10234,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO7380"
-			(at 217.17 210.82 0)
+			(at 236.22 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10051,7 +10243,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 217.17 210.82 0)
+			(at 236.22 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10060,7 +10252,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 217.17 210.82 0)
+			(at 236.22 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10369,7 +10561,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 196.85 227.33 0)
+		(at 215.9 227.33 0)
 		(unit 1)
 		(exclude_from_sim yes)
 		(in_bom no)
@@ -10378,7 +10570,7 @@
 		(fields_autoplaced yes)
 		(uuid "8e55ca10-5f52-4955-96ad-3817e5eba272")
 		(property "Reference" "H103"
-			(at 199.39 226.0599 0)
+			(at 218.44 226.0599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10387,7 +10579,7 @@
 			)
 		)
 		(property "Value" "M3"
-			(at 199.39 228.5999 0)
+			(at 218.44 228.5999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10396,7 +10588,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO7380"
-			(at 196.85 227.33 0)
+			(at 215.9 227.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10405,7 +10597,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 196.85 227.33 0)
+			(at 215.9 227.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10414,7 +10606,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 196.85 227.33 0)
+			(at 215.9 227.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11464,7 +11656,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 217.17 227.33 0)
+		(at 236.22 227.33 0)
 		(unit 1)
 		(exclude_from_sim yes)
 		(in_bom no)
@@ -11473,7 +11665,7 @@
 		(fields_autoplaced yes)
 		(uuid "cda52372-775f-48dc-b1ee-fa462ec88ec6")
 		(property "Reference" "H104"
-			(at 219.71 226.0599 0)
+			(at 238.76 226.0599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11482,7 +11674,7 @@
 			)
 		)
 		(property "Value" "M3"
-			(at 219.71 228.5999 0)
+			(at 238.76 228.5999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11491,7 +11683,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO7380"
-			(at 217.17 227.33 0)
+			(at 236.22 227.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11500,7 +11692,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 217.17 227.33 0)
+			(at 236.22 227.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11509,7 +11701,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 217.17 227.33 0)
+			(at 236.22 227.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12577,7 +12769,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 196.85 210.82 0)
+		(at 215.9 210.82 0)
 		(unit 1)
 		(exclude_from_sim yes)
 		(in_bom no)
@@ -12586,7 +12778,7 @@
 		(fields_autoplaced yes)
 		(uuid "eba215b2-a39d-40fb-b40f-64dab4c83fe4")
 		(property "Reference" "H101"
-			(at 199.39 209.5499 0)
+			(at 218.44 209.5499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12595,7 +12787,7 @@
 			)
 		)
 		(property "Value" "M3"
-			(at 199.39 212.0899 0)
+			(at 218.44 212.0899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12604,7 +12796,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_ISO7380"
-			(at 196.85 210.82 0)
+			(at 215.9 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12613,7 +12805,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 196.85 210.82 0)
+			(at 215.9 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12622,7 +12814,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 196.85 210.82 0)
+			(at 215.9 210.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)

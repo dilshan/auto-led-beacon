@@ -11,7 +11,7 @@
 		(title "Automatic Farm Light")
 		(date "2025-02-20")
 		(rev "1.0.0")
-		(company "Simtelic")
+		(company "Dilshan R Jayakody")
 		(comment 1 "https://gitlab.com/simtelic/pr0004-farm-light")
 		(comment 2 "Dilshan R Jayakody")
 	)
@@ -11452,6 +11452,19 @@
 			(justify left bottom mirror)
 		)
 	)
+	(gr_text "4S6DRJ"
+		(at 174.4 115.2 0)
+		(layer "B.SilkS")
+		(uuid "7415cded-0f60-4082-a6b8-c8e1ff2cc3d7")
+		(effects
+			(font
+				(size 1.25 1.25)
+				(thickness 0.25)
+				(bold yes)
+			)
+			(justify left bottom mirror)
+		)
+	)
 	(gr_text "REV 1.0.0"
 		(at 174.4 118.2 0)
 		(layer "B.SilkS")
@@ -11550,6 +11563,18 @@
 			(font
 				(size 1 1)
 				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "4S6DRJ"
+		(at 167.2 114.2 0)
+		(layer "F.SilkS")
+		(uuid "aea48faa-6e76-44fb-821a-95882fd5b0a9")
+		(effects
+			(font
+				(size 1.25 1.25)
+				(thickness 0.2)
 			)
 			(justify left bottom)
 		)

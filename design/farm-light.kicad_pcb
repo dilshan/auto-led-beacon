@@ -97,7 +97,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "../../../order-july-2025/farm-light/")
+			(outputdirectory "../gerber/")
 		)
 	)
 	(footprint "MountingHole:MountingHole_3.2mm_M3_ISO7380"

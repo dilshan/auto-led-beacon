@@ -1,5 +1,7 @@
 # Automatic Rechargeable LED Beacon Light
 
+![Prototype build](https://raw.githubusercontent.com/dilshan/auto-led-beacon/refs/heads/main/resources/prototype.png)
+
 A compact, battery-powered flashing LED beacon that switches itself on in the dark and off in daylight. It is designed for:
 
 - Roadside and vehicle emergencies

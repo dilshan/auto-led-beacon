@@ -21,7 +21,9 @@ The circuit uses no microcontroller and needs no firmware. A light-dependent res
 - Input protection with a 2A resettable fuse and a reverse-polarity clamp diode
 - On-board 18650 battery holder
 
-## Additional Components Required
+## Components
+
+The full bill of materials (BoM) is available in [BOM.md](BOM.md).
 
 These items are needed in addition to the PCB and its on-board components.
 

@@ -24,19 +24,9 @@ fp-info-cache
 *.dsn
 *.ses
 
-# Exported BOM files
+# Exported/Generated BOM files
 *.xml
 *.csv
 
-# SDCC
-
-*.lnk
-*.lst
-*.map
-*.mem
-*.rel
-*.rst
-*.sym
-
-# BOM file.
+# Include final BOM file.
 !design/farm-light-bom.csv

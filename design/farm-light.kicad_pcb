@@ -8,12 +8,13 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "Automatic Farm Light")
+		(title "Automatic Rechargeable LED Beacon Light")
 		(date "2025-02-20")
 		(rev "1.0.1")
 		(company "Gate&Grid")
-		(comment 1 "https://gitlab.com/gatengrid/farmlight.git")
+		(comment 1 "https://github.com/dilshan/auto-led-beacon")
 		(comment 2 "Dilshan R Jayakody")
+		(comment 3 "jayakody2000lk@gmail.com")
 	)
 	(layers
 		(0 "F.Cu" signal)

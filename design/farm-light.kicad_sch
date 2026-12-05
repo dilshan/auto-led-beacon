@@ -5,12 +5,13 @@
 	(uuid "943e4da5-4705-4d24-9f25-5c38a7281acf")
 	(paper "User" 431.8 266.7)
 	(title_block
-		(title "Automatic Farm Light")
+		(title "Automatic Rechargeable LED Beacon Light")
 		(date "2025-02-10")
 		(rev "1.0.1")
 		(company "Gate&Grid")
-		(comment 1 "https://gitlab.com/gatengrid/farmlight.git")
+		(comment 1 "https://github.com/dilshan/auto-led-beacon")
 		(comment 2 "Dilshan R Jayakody")
+		(comment 3 "jayakody2000lk@gmail.com")
 	)
 	(lib_symbols
 		(symbol "4xxx:HEF4093B"

@@ -37,3 +37,6 @@ fp-info-cache
 *.rel
 *.rst
 *.sym
+
+# BOM file.
+!design/farm-light-bom.csv

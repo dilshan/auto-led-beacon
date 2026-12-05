@@ -1,0 +1,27 @@
+Reference,Value,Footprint,Qty,Datasheet,Purchase Link
+BT101,18650 Holder,THT ,1,,https://s.click.aliexpress.com/e/_c4CgOxR7
+C101,4.7MFD,SMD 0805,1,,https://s.click.aliexpress.com/e/_c4qkYD5n
+"C102, C104",0.1MFD,SMD 0805,2,,https://s.click.aliexpress.com/e/_c3vWtboV
+"C103, C105",10MFD,SMD 0805,2,,https://s.click.aliexpress.com/e/_c4qkYD5n
+"D101, D102",1N4148W,SMD SOD-123,2,https://www.vishay.com/docs/85748/1n4148w.pdf,https://s.click.aliexpress.com/e/_c2ytBy4Z
+D103,LED (GREEN),THT 3mm,1,,https://s.click.aliexpress.com/e/_c395MjGd
+D104,LED (RED),THT 3mm,1,,https://s.click.aliexpress.com/e/_c395MjGd
+D105,M4,SMD SMA,1,,https://s.click.aliexpress.com/e/_c3xCNirX
+F101,6V 2.0A PPTC,SMD 1206,1,,https://s.click.aliexpress.com/e/_c4lgIYfX
+Q102,J3Y,SMD SOT-23,1,,https://s.click.aliexpress.com/e/_c4rzGJ45
+Q103,IRLR7843,SMD TO-252-2 (DPAK),1,http://www.irf.com/product-info/datasheets/data/irf3205.pdf,https://s.click.aliexpress.com/e/_c4ojKKXP
+Q104,2TY,SMD SOT-23,1,,https://s.click.aliexpress.com/e/_c4FBleCZ
+"R101, R103, R109, R110, R113",1K,SMD 0805,5,,https://s.click.aliexpress.com/e/_c4q597PT
+R102,GL4516,THT LDR 5mm,1,,https://s.click.aliexpress.com/e/_c3GCJxaZ
+R104,820K,SMD 0805,1,,https://s.click.aliexpress.com/e/_c4q597PT
+R105,22K,SMD 0805,1,,https://s.click.aliexpress.com/e/_c4q597PT
+R106,2.2M,SMD 0805,1,,https://s.click.aliexpress.com/e/_c4q597PT
+R107,100K,SMD 0805,1,,https://s.click.aliexpress.com/e/_c4q597PT
+R108,1R/2W,THT Axial,1,,https://s.click.aliexpress.com/e/_c4WxOul3
+R111,1.2K,SMD 0805,1,,https://s.click.aliexpress.com/e/_c4q597PT
+R112,100R,SMD 0805,1,,https://s.click.aliexpress.com/e/_c4q597PT
+RV101,100K,THT RM-065 Vertical,1,,https://s.click.aliexpress.com/e/_c4FuSAqz
+U101,HEF4093B,SMD SO-14,1,https://assets.nexperia.com/documents/data-sheet/HEF4093B.pdf,https://s.click.aliexpress.com/e/_c4NsBoIN
+U102,TP4056,SMD SOP-8,1,https://www.alldatasheet.com/datasheet-pdf/view/1132405/ASIC/TP4056.html,https://s.click.aliexpress.com/e/_c4taJzqD
+U103,DW01A,SMD SOT-23-6,1,https://hmsemi.com/downfile/dw01a.pdf,https://s.click.aliexpress.com/e/_c31RSYJB
+U104,FS8205A,SMD SOT-23-6,1,https://www.ic-fortune.com/upload/Download/FS8205A-DS-12_EN.pdf,https://s.click.aliexpress.com/e/_c31RSYJB
